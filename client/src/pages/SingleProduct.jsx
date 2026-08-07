@@ -58,7 +58,7 @@ useEffect(() => {
                   className="border max-w-24 border-gray-500/30 rounded overflow-hidden cursor-pointer"
                 >
                   <img
-                    src={`http://localhost:5000/images/${image}`}
+                    src={`https://general-store-tzjz.onrender.com`}
                     alt={`Thumbnail ${index + 1}`}
                   />
                 </div>
@@ -67,7 +67,7 @@ useEffect(() => {
 {/* --- */}
            <div className="border border-gray-500/30 max-w-100 rounded overflow-hidden">
               <img
-                src={`http://localhost:5000/images/${thumbnail}`}
+                src={`https://general-store-tzjz.onrender.com`}
                 alt="Selected product"
               />
         </div>

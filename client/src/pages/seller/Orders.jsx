@@ -22,7 +22,7 @@ const OrderModal = ({ order, onClose }) => {
           {order.items.map((item, i) => (
             <div key={i} className="flex items-center gap-4">
               <img
-                src={`http://localhost:5000/images/${item.product.image[0]}`}
+                src={`https://general-store-tzjz.onrender.com`}
                 alt={item.product.name}
                 className="w-14 h-14 object-cover border"
               />

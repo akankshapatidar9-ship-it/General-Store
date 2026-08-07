@@ -17,7 +17,7 @@ const ProductCard = ({ product }) => {
         <div className="flex items-center justify-center h-36 mb-4">
           <img
             className="object-contain max-h-full max-w-full transition-transform group-hover:scale-105"
-            src={`http://localhost:5000/images/${product.image[0]}`}
+            src={`https://general-store-tzjz.onrender.com`}
             alt={product.name}
           />
         </div>

@@ -135,7 +135,7 @@ const Cart = () => {
               >
                 <img
                   className="max-w-full h-full object-cover"
-                  src={`http://localhost:5000/images/${product.image[0]}`}
+                  src={`https://general-store-tzjz.onrender.com`}
                   alt={product.name}
                 />
               </div>

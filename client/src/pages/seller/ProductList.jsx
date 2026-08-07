@@ -38,7 +38,7 @@ const ProductList = () => {
     if (typeof imageValue === "string" && (imageValue.startsWith("http") || imageValue.startsWith("blob:"))) {
       return imageValue;
     }
-    return `http://localhost:5000/images/${imageValue}`;
+    return `https://general-store-tzjz.onrender.com`;
   };
 
   const startEdit = (product) => {
