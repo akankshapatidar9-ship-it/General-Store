@@ -11,6 +11,8 @@ const addressSchema = new mongoose.Schema({
   zipCode: { type: Number, required: true },
   country: { type: String, required: true },
   phone: { type: String, required: true },
+},{
+  timestamps: true // createdAt, updatedAt
 });
 
 const Address = mongoose.model("Address", addressSchema);

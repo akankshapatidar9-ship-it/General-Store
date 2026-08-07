@@ -52,7 +52,7 @@ const Navbar = () => {
     >
       {/* --------------------- Logo --------------------- */}
       <Link to="/" className="flex items-center gap-2">
-        <img src={logo2} alt="CMM" className="w-60 h-60 object-contain" />
+        <img src={logo2} alt="ME" className="w-60 h-60 object-contain" />
       </Link>
 
       {/* --------------------- Desktop Menu --------------------- */}

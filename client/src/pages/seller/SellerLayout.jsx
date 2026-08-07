@@ -37,7 +37,7 @@ const SellerLayout = () => {
       >
         <div className="flex items-center justify-between px-4 md:px-8 py-3">
           <Link to={"/"}>
-            <h1 className="text-2xl font-semibold">CMM </h1>
+            <h1 className="text-2xl font-semibold">ME</h1>
           </Link>
           <div className="flex items-center gap-5 text-gray-600">
             <p>Let’s Get to Work, Admin</p>

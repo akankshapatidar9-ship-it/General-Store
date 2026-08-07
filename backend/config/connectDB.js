@@ -40,16 +40,3 @@ export const connectDB = async () => {
 //   }
 // };
 
-// import mongoose from "mongoose";
-
-// export const connectDB = async () => {
-//   console.log("URI:", process.env.MONGO_URI);
-
-//   try {
-//     await mongoose.connect(process.env.MONGO_URI);
-//     console.log("MongoDB connected");
-//   } catch (error) {
-//     console.error(error);
-//     process.exit(1);
-//   }
-// };
